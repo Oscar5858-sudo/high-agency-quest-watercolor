@@ -891,13 +891,6 @@ export default function App() {
               poidh bounty #1650
             </a>
           </p>
-          <a
-            href="./singapore_day1_final.mp4"
-            download="singapore_day1_final.mp4"
-            className="text-[11px] text-[#8B735B] underline decoration-[#D8CCBA] underline-offset-4 hover:text-[#2B1F14]"
-          >
-            Previous archive (#1640 MP4)
-          </a>
         </div>
       </footer>
 
