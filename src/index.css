@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-editorial: "Lora", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #FBF7F0;
+  color: #2B1F14;
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: #FBF7F0;
+  color: #2B1F14;
+  font-family: var(--font-sans);
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #F3ECE0;
+}
+::-webkit-scrollbar-thumb {
+  background: #C9B9A2;
+  border-radius: 4px;
+}
